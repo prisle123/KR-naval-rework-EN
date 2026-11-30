@@ -3837,6 +3837,12 @@ spriteTypes = {
         		name = "GFX_SPA_early_ship_hull_heavy_medium"
         		texturefile = "gfx/interface/technologies/Spain/SPA_battleship1.png"
         	}
+	# carrier
+
+			spriteType = {
+				name = "GFX_SPA_improved_ship_hull_carrier_medium"
+				texturefile = "gfx/interface/technologies/Spain/SPA_carrier3.png"
+			}
 
 ### SPR ###
 	# destroyer

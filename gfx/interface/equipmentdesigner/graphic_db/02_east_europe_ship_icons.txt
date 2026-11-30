@@ -1521,6 +1521,7 @@ RUS = {
 				GFX_RUS_vnr_ship_hull_light_2_medium
 				GFX_RUS_vnr_ship_hull_light_3_medium
 				GFX_RUS_vnr_ship_hull_light_4_medium
+                "gfx/interface/technologies/extra/RUS_destroyer_Kotlin.png"
             }
         }
 
@@ -1542,6 +1543,7 @@ RUS = {
 				GFX_RUS_vnr_ship_hull_light_2_medium
 				GFX_RUS_vnr_ship_hull_light_3_medium
 				GFX_RUS_vnr_ship_hull_light_4_medium
+                "gfx/interface/technologies/extra/RUS_destroyer_Kotlin.png"
 				GFX_RUS_vnr_ship_hull_light_5_medium
 				"gfx/interface/technologies/extra/RUS_destroyer_Kanin.png"
             }
@@ -1885,6 +1887,7 @@ RUS = {
 				GFX_RUS_vnr_ship_hull_carrier_1_medium
 				GFX_RUS_vnr_ship_hull_carrier_2_medium
 				GFX_RUS_vnr_ship_hull_carrier_3_medium
+                "gfx/interface/technologies/extra/RUS_carrier_Kiev.png"
                 "gfx/interface/technologies/extra/RUS_carrier_Kuznetsov.png"
             }
         }

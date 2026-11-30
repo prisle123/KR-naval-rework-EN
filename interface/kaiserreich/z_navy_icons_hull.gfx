@@ -4824,56 +4824,12 @@ spriteTypes = {
         		name = "GFX_SPA_vnr_ship_hull_heavy_1_medium"
         		texturefile = "gfx/interface/technologies/Spain/SPA_battleship1.png"
         	}
+	# carrier 
 
-### SPR ###
-	# destroyer
-
-        	spriteType = {
-        		name = "GFX_SPR_vnr_ship_hull_light_1_medium"
-        		texturefile = "gfx/interface/technologies/Spain/SPA_destroyer1.png"
-        	}
-        	spriteType = {
-        		name = "GFX_SPR_vnr_ship_hull_light_2_medium"
-        		texturefile = "gfx/interface/technologies/Spain/SPA_destroyer2.png"
-        	}
 			spriteType = {
-        		name = "GFX_SPR_vnr_ship_hull_light_3_medium"
-        		texturefile = "gfx/interface/technologies/Spain/SPA_destroyer3.png"
-        	}
-			spriteType = {
-        		name = "GFX_SPR_vnr_ship_hull_light_4_medium"
-        		texturefile = "gfx/interface/technologies/Spain/SPA_destroyer4.png"
-        	}
-			spriteType = {
-        		name = "GFX_SPR_vnr_ship_hull_light_5_medium"
-        		texturefile = "gfx/interface/technologies/Spain/SPA_destroyer5.png"
-        	}
-	# light cruiser
-
-        	spriteType = {
-        		name = "GFX_SPR_vnr_ship_hull_cruiser_1_medium"
-        		texturefile = "gfx/interface/technologies/Spain/SPA_light_cruiser1.png"
-        	}
-        	spriteType = {
-        		name = "GFX_SPR_vnr_ship_hull_cruiser_2_medium"
-        		texturefile = "gfx/interface/technologies/Spain/SPA_light_cruiser2.png"
-        	}
-			spriteType = {
-        		name = "GFX_SPR_vnr_ship_hull_cruiser_3_medium"
-        		texturefile = "gfx/interface/technologies/Spain/SPA_light_cruiser3.png"
-        	}
-	# heavy cruiser
-
-        	spriteType = {
-        		name = "GFX_SPR_vnr_ship_hull_cruiser_2_capital_medium"
-        		texturefile = "gfx/interface/technologies/Spain/SPA_heavy_cruiser2.png"
-        	}
-	# battleship
-
-        	spriteType = {
-        		name = "GFX_SPR_vnr_ship_hull_heavy_1_medium"
-        		texturefile = "gfx/interface/technologies/Spain/SPA_battleship1.png"
-        	}
+				name = "GFX_SPA_vnr_ship_hull_carrier_2_medium"
+				texturefile = "gfx/interface/technologies/Spain/SPA_carrier3.png"
+			}
 
 ### ENG ###
 	# destroyer

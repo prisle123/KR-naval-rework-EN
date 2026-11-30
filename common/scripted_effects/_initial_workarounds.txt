@@ -25,6 +25,12 @@ ai_doctrine_workaround = {
 			set_sub_doctrine = submarine_fleet_operations
 			set_sub_doctrine = trade_supply_network
 		}
+		else = {
+			set_grand_doctrine = new_base_strike
+			set_sub_doctrine = fast_battleship_primacy
+			set_sub_doctrine = floating_airfields
+			set_sub_doctrine = submarine_fleet_operations
+		}
 	}
 	USA = {
 		if = {
@@ -39,6 +45,11 @@ ai_doctrine_workaround = {
 			set_sub_doctrine = carrier_battlegroups
 			set_sub_doctrine = support_integrated_operations
 			set_sub_doctrine = submarine_fleet_operations
+			set_sub_doctrine = industrialized_naval_logistics
+		}
+		else = {
+			set_grand_doctrine = new_base_strike
+			set_sub_doctrine = support_integrated_operations
 			set_sub_doctrine = industrialized_naval_logistics
 		}
 	}
@@ -57,6 +68,12 @@ ai_doctrine_workaround = {
 			set_sub_doctrine = capital_hunters
 			set_sub_doctrine = centralized_logistics_planning
 		}
+		else = {
+			set_grand_doctrine = new_base_strike
+			set_sub_doctrine = fast_battleship_primacy
+			set_sub_doctrine = torpedo_primacy
+			set_sub_doctrine = centralized_logistics_planning
+		}
 	}
 	GER = {
 		if = {
@@ -73,6 +90,12 @@ ai_doctrine_workaround = {
 			set_sub_doctrine = wolfpacks
 			set_sub_doctrine = trade_supply_network
 		}
+		else = {
+			set_grand_doctrine = new_fleet_in_being
+			set_sub_doctrine = fast_battleship_primacy
+			set_sub_doctrine = convoy_escort
+			set_sub_doctrine = wolfpacks
+		}
 	}
 	FRA = {
 		if = {
@@ -85,6 +108,12 @@ ai_doctrine_workaround = {
 			set_grand_doctrine = new_convoy_raiding
 			set_sub_doctrine = battlecruiser_supremacy
 			set_sub_doctrine = subsidiary_carrier_support
+			set_sub_doctrine = jeune_ecole
+			set_sub_doctrine = capital_hunters
+			set_sub_doctrine = centralized_logistics_planning
+		}
+		else = {
+			set_grand_doctrine = new_convoy_raiding
 			set_sub_doctrine = jeune_ecole
 			set_sub_doctrine = capital_hunters
 			set_sub_doctrine = centralized_logistics_planning
@@ -103,6 +132,10 @@ ai_doctrine_workaround = {
 			set_sub_doctrine = convoy_escort
 			set_sub_doctrine = capital_hunters
 		}
+		else = {
+			set_grand_doctrine = new_fleet_in_being
+			set_sub_doctrine = capital_hunters
+		}
 	}
 	RUS = {
 		if = {
@@ -115,6 +148,10 @@ ai_doctrine_workaround = {
 			set_grand_doctrine = new_littoral_defense
 			set_sub_doctrine = armored_raiders
 			set_sub_doctrine = jeune_ecole
+			set_sub_doctrine = submarine_coastal_defense
+		}
+		else = {
+			set_grand_doctrine = new_littoral_defense
 			set_sub_doctrine = submarine_coastal_defense
 		}
 	}

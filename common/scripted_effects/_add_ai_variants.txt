@@ -1034,7 +1034,7 @@ FRA_AI_variants_1943 = {
 		}
 	}
 	create_equipment_variant = {
-		name = "Sebastian Faure Class"
+		name = "Amiens Class"
 		role_icon_index = 9
 		type = vnr_ship_hull_carrier_3
 		parent_version = 0

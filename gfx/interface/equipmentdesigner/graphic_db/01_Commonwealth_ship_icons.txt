@@ -428,6 +428,7 @@ ENG = {
                 "gfx/interface/technologies/England/ENG_carrier_Furious.png"
                 "gfx/interface/technologies/England/ENG_carrier_Rebecca.png"
 				GFX_ENG_vnr_ship_hull_carrier_conversion_bb_medium
+                "gfx/interface/technologies/extra/ENG_carrier_Unicorn.png"
 			}
 		}
     }
@@ -448,7 +449,9 @@ ENG = {
                 "gfx/interface/technologies/England/ENG_carrier_Rebecca.png"
 				GFX_ENG_vnr_ship_hull_carrier_conversion_bb_medium
                 GFX_ENG_vnr_ship_hull_carrier_1_medium
+                "gfx/interface/technologies/extra/ENG_carrier_Unicorn.png"
 				"gfx/interface/technologies/extra/ENG_carrier_Colossus.png"
+                "gfx/interface/technologies/extra/ENG_carrier_Centaur.png"
             }
         }
 
@@ -470,7 +473,9 @@ ENG = {
                 "gfx/interface/technologies/England/ENG_carrier_Rebecca.png"
 				GFX_ENG_vnr_ship_hull_carrier_conversion_bb_medium
                 GFX_ENG_vnr_ship_hull_carrier_1_medium
+                "gfx/interface/technologies/extra/ENG_carrier_Unicorn.png"
 				"gfx/interface/technologies/extra/ENG_carrier_Colossus.png"
+                "gfx/interface/technologies/extra/ENG_carrier_Centaur.png"
 				GFX_ENG_vnr_ship_hull_carrier_2_medium
             }
         }
@@ -493,7 +498,9 @@ ENG = {
                 "gfx/interface/technologies/England/ENG_carrier_Rebecca.png"
 				GFX_ENG_vnr_ship_hull_carrier_conversion_bb_medium
                 GFX_ENG_vnr_ship_hull_carrier_1_medium
+                "gfx/interface/technologies/extra/ENG_carrier_Unicorn.png"
 				"gfx/interface/technologies/extra/ENG_carrier_Colossus.png"
+                "gfx/interface/technologies/extra/ENG_carrier_Centaur.png"
 				GFX_ENG_vnr_ship_hull_carrier_2_medium
 				GFX_ENG_vnr_ship_hull_carrier_3_medium
             }
@@ -1057,6 +1064,7 @@ CAN = {
                 "gfx/interface/technologies/England/ENG_carrier_Furious.png"
                 "gfx/interface/technologies/England/ENG_carrier_Rebecca.png"
 				GFX_ENG_vnr_ship_hull_carrier_conversion_bb_medium
+                "gfx/interface/technologies/extra/ENG_carrier_Unicorn.png"
 			}
 		}
     }
@@ -1077,7 +1085,9 @@ CAN = {
                 "gfx/interface/technologies/England/ENG_carrier_Rebecca.png"
 				GFX_ENG_vnr_ship_hull_carrier_conversion_bb_medium
                 GFX_ENG_vnr_ship_hull_carrier_1_medium
+                "gfx/interface/technologies/extra/ENG_carrier_Unicorn.png"
 				"gfx/interface/technologies/extra/ENG_carrier_Colossus.png"
+                "gfx/interface/technologies/extra/ENG_carrier_Centaur.png"
             }
         }
 
@@ -1099,7 +1109,9 @@ CAN = {
                 "gfx/interface/technologies/England/ENG_carrier_Rebecca.png"
 				GFX_ENG_vnr_ship_hull_carrier_conversion_bb_medium
                 GFX_ENG_vnr_ship_hull_carrier_1_medium
+                "gfx/interface/technologies/extra/ENG_carrier_Unicorn.png"
 				"gfx/interface/technologies/extra/ENG_carrier_Colossus.png"
+                "gfx/interface/technologies/extra/ENG_carrier_Centaur.png"
 				GFX_ENG_vnr_ship_hull_carrier_2_medium
             }
         }
@@ -1122,7 +1134,9 @@ CAN = {
                 "gfx/interface/technologies/England/ENG_carrier_Rebecca.png"
 				GFX_ENG_vnr_ship_hull_carrier_conversion_bb_medium
                 GFX_ENG_vnr_ship_hull_carrier_1_medium
+                "gfx/interface/technologies/extra/ENG_carrier_Unicorn.png"
 				"gfx/interface/technologies/extra/ENG_carrier_Colossus.png"
+                "gfx/interface/technologies/extra/ENG_carrier_Centaur.png"
 				GFX_ENG_vnr_ship_hull_carrier_2_medium
 				GFX_ENG_vnr_ship_hull_carrier_3_medium
             }
@@ -1688,6 +1702,7 @@ GBR = {
                 "gfx/interface/technologies/England/ENG_carrier_Furious.png"
                 "gfx/interface/technologies/England/ENG_carrier_Rebecca.png"
 				GFX_ENG_vnr_ship_hull_carrier_conversion_bb_medium
+                "gfx/interface/technologies/extra/ENG_carrier_Unicorn.png"
 			}
 		}
     }
@@ -1708,7 +1723,9 @@ GBR = {
                 "gfx/interface/technologies/England/ENG_carrier_Rebecca.png"
 				GFX_ENG_vnr_ship_hull_carrier_conversion_bb_medium
                 GFX_ENG_vnr_ship_hull_carrier_1_medium
+                "gfx/interface/technologies/extra/ENG_carrier_Unicorn.png"
 				"gfx/interface/technologies/extra/ENG_carrier_Colossus.png"
+                "gfx/interface/technologies/extra/ENG_carrier_Centaur.png"
             }
         }
 
@@ -1730,7 +1747,9 @@ GBR = {
                 "gfx/interface/technologies/England/ENG_carrier_Rebecca.png"
 				GFX_ENG_vnr_ship_hull_carrier_conversion_bb_medium
                 GFX_ENG_vnr_ship_hull_carrier_1_medium
+                "gfx/interface/technologies/extra/ENG_carrier_Unicorn.png"
 				"gfx/interface/technologies/extra/ENG_carrier_Colossus.png"
+                "gfx/interface/technologies/extra/ENG_carrier_Centaur.png"
 				GFX_ENG_vnr_ship_hull_carrier_2_medium
             }
         }
@@ -1753,7 +1772,9 @@ GBR = {
                 "gfx/interface/technologies/England/ENG_carrier_Rebecca.png"
 				GFX_ENG_vnr_ship_hull_carrier_conversion_bb_medium
                 GFX_ENG_vnr_ship_hull_carrier_1_medium
+                "gfx/interface/technologies/extra/ENG_carrier_Unicorn.png"
 				"gfx/interface/technologies/extra/ENG_carrier_Colossus.png"
+                "gfx/interface/technologies/extra/ENG_carrier_Centaur.png"
 				GFX_ENG_vnr_ship_hull_carrier_2_medium
 				GFX_ENG_vnr_ship_hull_carrier_3_medium
             }
@@ -2319,6 +2340,7 @@ IMP = {
                 "gfx/interface/technologies/England/ENG_carrier_Furious.png"
                 "gfx/interface/technologies/England/ENG_carrier_Rebecca.png"
 				GFX_ENG_vnr_ship_hull_carrier_conversion_bb_medium
+                "gfx/interface/technologies/extra/ENG_carrier_Unicorn.png"
 			}
 		}
     }
@@ -2339,7 +2361,9 @@ IMP = {
                 "gfx/interface/technologies/England/ENG_carrier_Rebecca.png"
 				GFX_ENG_vnr_ship_hull_carrier_conversion_bb_medium
                 GFX_ENG_vnr_ship_hull_carrier_1_medium
+                "gfx/interface/technologies/extra/ENG_carrier_Unicorn.png"
 				"gfx/interface/technologies/extra/ENG_carrier_Colossus.png"
+                "gfx/interface/technologies/extra/ENG_carrier_Centaur.png"
             }
         }
 
@@ -2361,7 +2385,9 @@ IMP = {
                 "gfx/interface/technologies/England/ENG_carrier_Rebecca.png"
 				GFX_ENG_vnr_ship_hull_carrier_conversion_bb_medium
                 GFX_ENG_vnr_ship_hull_carrier_1_medium
+                "gfx/interface/technologies/extra/ENG_carrier_Unicorn.png"
 				"gfx/interface/technologies/extra/ENG_carrier_Colossus.png"
+                "gfx/interface/technologies/extra/ENG_carrier_Centaur.png"
 				GFX_ENG_vnr_ship_hull_carrier_2_medium
             }
         }
@@ -2384,7 +2410,9 @@ IMP = {
                 "gfx/interface/technologies/England/ENG_carrier_Rebecca.png"
 				GFX_ENG_vnr_ship_hull_carrier_conversion_bb_medium
                 GFX_ENG_vnr_ship_hull_carrier_1_medium
+                "gfx/interface/technologies/extra/ENG_carrier_Unicorn.png"
 				"gfx/interface/technologies/extra/ENG_carrier_Colossus.png"
+                "gfx/interface/technologies/extra/ENG_carrier_Centaur.png"
 				GFX_ENG_vnr_ship_hull_carrier_2_medium
 				GFX_ENG_vnr_ship_hull_carrier_3_medium
             }
@@ -2949,6 +2977,7 @@ AST = {
                 "gfx/interface/technologies/England/ENG_carrier_Furious.png"
                 "gfx/interface/technologies/England/ENG_carrier_Rebecca.png"
 				GFX_ENG_vnr_ship_hull_carrier_conversion_bb_medium
+                "gfx/interface/technologies/extra/ENG_carrier_Unicorn.png"
 			}
 		}
     }
@@ -2969,7 +2998,9 @@ AST = {
                 "gfx/interface/technologies/England/ENG_carrier_Rebecca.png"
 				GFX_ENG_vnr_ship_hull_carrier_conversion_bb_medium
                 GFX_ENG_vnr_ship_hull_carrier_1_medium
+                "gfx/interface/technologies/extra/ENG_carrier_Unicorn.png"
 				"gfx/interface/technologies/extra/ENG_carrier_Colossus.png"
+                "gfx/interface/technologies/extra/ENG_carrier_Centaur.png"
             }
         }
 
@@ -2991,7 +3022,9 @@ AST = {
                 "gfx/interface/technologies/England/ENG_carrier_Rebecca.png"
 				GFX_ENG_vnr_ship_hull_carrier_conversion_bb_medium
                 GFX_ENG_vnr_ship_hull_carrier_1_medium
+                "gfx/interface/technologies/extra/ENG_carrier_Unicorn.png"
 				"gfx/interface/technologies/extra/ENG_carrier_Colossus.png"
+                "gfx/interface/technologies/extra/ENG_carrier_Centaur.png"
 				GFX_ENG_vnr_ship_hull_carrier_2_medium
             }
         }
@@ -3014,7 +3047,9 @@ AST = {
                 "gfx/interface/technologies/England/ENG_carrier_Rebecca.png"
 				GFX_ENG_vnr_ship_hull_carrier_conversion_bb_medium
                 GFX_ENG_vnr_ship_hull_carrier_1_medium
+                "gfx/interface/technologies/extra/ENG_carrier_Unicorn.png"
 				"gfx/interface/technologies/extra/ENG_carrier_Colossus.png"
+                "gfx/interface/technologies/extra/ENG_carrier_Centaur.png"
 				GFX_ENG_vnr_ship_hull_carrier_2_medium
 				GFX_ENG_vnr_ship_hull_carrier_3_medium
             }
@@ -3579,6 +3614,7 @@ SAF = {
                 "gfx/interface/technologies/England/ENG_carrier_Furious.png"
                 "gfx/interface/technologies/England/ENG_carrier_Rebecca.png"
 				GFX_ENG_vnr_ship_hull_carrier_conversion_bb_medium
+                "gfx/interface/technologies/extra/ENG_carrier_Unicorn.png"
 			}
 		}
     }
@@ -3599,7 +3635,9 @@ SAF = {
                 "gfx/interface/technologies/England/ENG_carrier_Rebecca.png"
 				GFX_ENG_vnr_ship_hull_carrier_conversion_bb_medium
                 GFX_ENG_vnr_ship_hull_carrier_1_medium
+                "gfx/interface/technologies/extra/ENG_carrier_Unicorn.png"
 				"gfx/interface/technologies/extra/ENG_carrier_Colossus.png"
+                "gfx/interface/technologies/extra/ENG_carrier_Centaur.png"
             }
         }
 
@@ -3621,7 +3659,9 @@ SAF = {
                 "gfx/interface/technologies/England/ENG_carrier_Rebecca.png"
 				GFX_ENG_vnr_ship_hull_carrier_conversion_bb_medium
                 GFX_ENG_vnr_ship_hull_carrier_1_medium
+                "gfx/interface/technologies/extra/ENG_carrier_Unicorn.png"
 				"gfx/interface/technologies/extra/ENG_carrier_Colossus.png"
+                "gfx/interface/technologies/extra/ENG_carrier_Centaur.png"
 				GFX_ENG_vnr_ship_hull_carrier_2_medium
             }
         }
@@ -3644,7 +3684,9 @@ SAF = {
                 "gfx/interface/technologies/England/ENG_carrier_Rebecca.png"
 				GFX_ENG_vnr_ship_hull_carrier_conversion_bb_medium
                 GFX_ENG_vnr_ship_hull_carrier_1_medium
+                "gfx/interface/technologies/extra/ENG_carrier_Unicorn.png"
 				"gfx/interface/technologies/extra/ENG_carrier_Colossus.png"
+                "gfx/interface/technologies/extra/ENG_carrier_Centaur.png"
 				GFX_ENG_vnr_ship_hull_carrier_2_medium
 				GFX_ENG_vnr_ship_hull_carrier_3_medium
             }
@@ -4209,6 +4251,7 @@ WIF = {
                 "gfx/interface/technologies/England/ENG_carrier_Furious.png"
                 "gfx/interface/technologies/England/ENG_carrier_Rebecca.png"
 				GFX_ENG_vnr_ship_hull_carrier_conversion_bb_medium
+                "gfx/interface/technologies/extra/ENG_carrier_Unicorn.png"
 			}
 		}
     }
@@ -4229,7 +4272,9 @@ WIF = {
                 "gfx/interface/technologies/England/ENG_carrier_Rebecca.png"
 				GFX_ENG_vnr_ship_hull_carrier_conversion_bb_medium
                 GFX_ENG_vnr_ship_hull_carrier_1_medium
+                "gfx/interface/technologies/extra/ENG_carrier_Unicorn.png"
 				"gfx/interface/technologies/extra/ENG_carrier_Colossus.png"
+                "gfx/interface/technologies/extra/ENG_carrier_Centaur.png"
             }
         }
 
@@ -4251,7 +4296,9 @@ WIF = {
                 "gfx/interface/technologies/England/ENG_carrier_Rebecca.png"
 				GFX_ENG_vnr_ship_hull_carrier_conversion_bb_medium
                 GFX_ENG_vnr_ship_hull_carrier_1_medium
+                "gfx/interface/technologies/extra/ENG_carrier_Unicorn.png"
 				"gfx/interface/technologies/extra/ENG_carrier_Colossus.png"
+                "gfx/interface/technologies/extra/ENG_carrier_Centaur.png"
 				GFX_ENG_vnr_ship_hull_carrier_2_medium
             }
         }
@@ -4274,7 +4321,9 @@ WIF = {
                 "gfx/interface/technologies/England/ENG_carrier_Rebecca.png"
 				GFX_ENG_vnr_ship_hull_carrier_conversion_bb_medium
                 GFX_ENG_vnr_ship_hull_carrier_1_medium
+                "gfx/interface/technologies/extra/ENG_carrier_Unicorn.png"
 				"gfx/interface/technologies/extra/ENG_carrier_Colossus.png"
+                "gfx/interface/technologies/extra/ENG_carrier_Centaur.png"
 				GFX_ENG_vnr_ship_hull_carrier_2_medium
 				GFX_ENG_vnr_ship_hull_carrier_3_medium
             }
@@ -4839,6 +4888,7 @@ RAJ = {
                 "gfx/interface/technologies/England/ENG_carrier_Furious.png"
                 "gfx/interface/technologies/England/ENG_carrier_Rebecca.png"
 				GFX_ENG_vnr_ship_hull_carrier_conversion_bb_medium
+                "gfx/interface/technologies/extra/ENG_carrier_Unicorn.png"
 			}
 		}
     }
@@ -4859,7 +4909,9 @@ RAJ = {
                 "gfx/interface/technologies/England/ENG_carrier_Rebecca.png"
 				GFX_ENG_vnr_ship_hull_carrier_conversion_bb_medium
                 GFX_ENG_vnr_ship_hull_carrier_1_medium
+                "gfx/interface/technologies/extra/ENG_carrier_Unicorn.png"
 				"gfx/interface/technologies/extra/ENG_carrier_Colossus.png"
+                "gfx/interface/technologies/extra/ENG_carrier_Centaur.png"
             }
         }
 
@@ -4881,7 +4933,9 @@ RAJ = {
                 "gfx/interface/technologies/England/ENG_carrier_Rebecca.png"
 				GFX_ENG_vnr_ship_hull_carrier_conversion_bb_medium
                 GFX_ENG_vnr_ship_hull_carrier_1_medium
+                "gfx/interface/technologies/extra/ENG_carrier_Unicorn.png"
 				"gfx/interface/technologies/extra/ENG_carrier_Colossus.png"
+                "gfx/interface/technologies/extra/ENG_carrier_Centaur.png"
 				GFX_ENG_vnr_ship_hull_carrier_2_medium
             }
         }
@@ -4904,7 +4958,9 @@ RAJ = {
                 "gfx/interface/technologies/England/ENG_carrier_Rebecca.png"
 				GFX_ENG_vnr_ship_hull_carrier_conversion_bb_medium
                 GFX_ENG_vnr_ship_hull_carrier_1_medium
+                "gfx/interface/technologies/extra/ENG_carrier_Unicorn.png"
 				"gfx/interface/technologies/extra/ENG_carrier_Colossus.png"
+                "gfx/interface/technologies/extra/ENG_carrier_Centaur.png"
 				GFX_ENG_vnr_ship_hull_carrier_2_medium
 				GFX_ENG_vnr_ship_hull_carrier_3_medium
             }
