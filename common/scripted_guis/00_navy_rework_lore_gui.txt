@@ -7,6 +7,15 @@ scripted_gui = {
 
         visible = { has_country_flag = naval_lore_gui_show }
 
+        triggers = {
+            naval_lore_gui_documentary_button_english_visible = {
+                has_global_flag = navy_rework_english
+            }
+            naval_lore_gui_documentary_button_chinese_visible = {
+                has_global_flag = navy_rework_chinese
+            }
+        }
+
         effects = {
             naval_lore_gui_option_button_click = {
                 clr_country_flag = naval_lore_gui_show

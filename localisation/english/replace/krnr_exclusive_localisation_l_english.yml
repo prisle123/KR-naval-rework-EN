@@ -27,3 +27,6 @@
  RULE_ALLOW_SMS_KAISER_WILHELM: "Spawn SMS Kaiser Wilhelm"
  RULE_ALLOW_SMS_KAISER_WILHELM_BLOCKED_DESC: "§RDisable§! the spawn of §YSMS Kaiser Wilhelm§!.\n\n§YSMS Kaiser Wilhelm§! is a 80,000-ton battleship that can hardly be built in real world, but it has been a symbol of §gKRNR§! and its inspiration, the old naval rework of §gKaiserreich§!."
  RULE_ALLOW_SMS_KAISER_WILHELM_FREE_DESC: "§GEnable§! the spawn of §YSMS Kaiser Wilhelm§!.\n\n§YSMS Kaiser Wilhelm§! is a 80,000-ton battleship that can hardly be built in real world, but it has been a symbol of §gKRNR§! and its inspiration, the old naval rework of §gKaiserreich§!."
+
+ # button text
+  naval_lore_gui_documentary_button_text: "The Naval Race"
