@@ -255,7 +255,7 @@ naval_capital_battleship = {
 
 naval_capital_battleship_expert = {
 	category = naval
-	available_for = { ENG USA JAP GER ITA FRA SOV }
+	available_for = { ENG USA ACC WCA APG JAP GER GEA MAF RUS FRA }
 	roles = { vnr_naval_capital_bb }
 	priority = { base = 85 }
 

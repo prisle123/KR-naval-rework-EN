@@ -223,7 +223,7 @@ naval_sub = {
 
 naval_sub_expert = {
 	category = naval
-	available_for = { ENG JAP USA ITA FRA GER SOV }
+	available_for = { ENG USA ACC WCA APG JAP GER GEA MAF RUS FRA }
 	roles = { vnr_naval_submarine }
 	priority = { base = 90 }
 

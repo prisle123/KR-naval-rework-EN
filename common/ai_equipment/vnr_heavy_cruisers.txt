@@ -251,7 +251,7 @@ naval_cruiser_heavy = {
 
 naval_cruiser_heavy_expert = {
 	category = naval
-	available_for = { ENG USA JAP GER ITA FRA SOV }
+	available_for = { ENG USA ACC WCA APG JAP GER GEA MAF RUS FRA }
 	roles = { vnr_naval_cruiser_heavy }
 	priority = { base = 30 }
 	

@@ -254,7 +254,7 @@ naval_cruiser_light = {
 
 naval_cruiser_light_expert = {
 	category = naval
-	available_for = { ENG JAP USA ITA FRA GER SOV }
+	available_for = { ENG USA ACC WCA APG JAP GER GEA MAF RUS FRA }
 	roles = { vnr_naval_cruiser_light }
 	priority = { base = 110 }
 

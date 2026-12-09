@@ -49,7 +49,7 @@ ai_doctrine_workaround = {
 		}
 		else = {
 			set_grand_doctrine = new_base_strike
-			set_sub_doctrine = battlecruiser_supremacy
+			set_sub_doctrine = submarine_fleet_operations
 			set_sub_doctrine = support_integrated_operations
 			set_sub_doctrine = industrialized_naval_logistics
 		}
@@ -85,7 +85,7 @@ ai_doctrine_workaround = {
 				}
 			}
 			set_grand_doctrine = new_fleet_in_being
-			set_sub_doctrine = fast_battleship_primacy
+			set_sub_doctrine = battlecruiser_supremacy
 			set_sub_doctrine = floating_airfields
 			set_sub_doctrine = convoy_escort
 			set_sub_doctrine = wolfpacks
@@ -94,7 +94,7 @@ ai_doctrine_workaround = {
 		else = {
 			set_grand_doctrine = new_fleet_in_being
 			set_sub_doctrine = battlecruiser_supremacy
-			set_sub_doctrine = convoy_escort
+			set_sub_doctrine = trade_supply_network
 			set_sub_doctrine = wolfpacks
 		}
 	}

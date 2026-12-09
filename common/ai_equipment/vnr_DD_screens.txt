@@ -256,7 +256,7 @@ naval_screen = {
 
 naval_screen_expert = {
 	category = naval
-	available_for = { ENG USA JAP GER ITA FRA SOV }
+	available_for = { ENG USA ACC WCA APG JAP GER GEA MAF RUS FRA }
 	roles = { vnr_naval_screen }
 	priority = { base = 140 }
 
